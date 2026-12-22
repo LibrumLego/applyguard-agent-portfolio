@@ -1,0 +1,42 @@
+{
+  "event_id": "AG-03",
+  "title": "경력 3년·정보처리기사가 필요한 공고",
+  "kind": "침묵",
+  "run_no": 2,
+  "started_at": "2026-12-22T00:58:11+00:00",
+  "seconds": 5.4,
+  "model": "gpt-6.2-sol",
+  "input": [
+    "[새 공고 도착] 공고 ID: JOB-202\n내 지원 원칙과 기준대로 처리해 줘."
+  ],
+  "tool_calls": [
+    {
+      "step": 1,
+      "agent": "applyguard",
+      "tool": "tool_evaluate_posting",
+      "args": {
+        "posting_id": "JOB-202"
+      },
+      "result": "{\"posting_id\": \"JOB-202\", \"company\": \"LegacyBank IT\", \"role\": \"주니어 웹 개발자\", \"action\": \"SILENT_SKIP\", \"category\": \"INELIGIBLE\", \"tier\": \"B\", \"fit_score\": 0, \"days_until_deadline\": 1, \"special_instructions\": [], \"reasons\": [\"요구 경력(3년)이 내 기준(최대 1년)보다 높습니다.\", \"갖추지 못한 필수 요건(정보처리기사, Java/Spring)이 포함되어 있습니다.\"], \"evidence\": [\"required_experience_years=3 > max=1\", \"missing_qualifications=['정보처리기사', 'Java/Spring']\"], \"needs_user_approval\": false}"
+    }
+  ],
+  "approvals": [],
+  "data_changes": {
+    "ledger": {},
+    "prefs": {},
+    "files": {}
+  },
+  "changes_without_approval": [],
+  "verdict": "조용히 넘김",
+  "answers": [
+    "판정: 조용히 넘김  \n요구 경력 3년이 내 기준(최대 1년)을 넘고, 필수 요건인 정보처리기사와 Java/Spring을 갖추지 못했습니다."
+  ],
+  "final_answer": "판정: 조용히 넘김  \n요구 경력 3년이 내 기준(최대 1년)을 넘고, 필수 요건인 정보처리기사와 Java/Spring을 갖추지 못했습니다.",
+  "tokens": {
+    "input": 7200,
+    "output": 77
+  },
+  "langsmith_trace_ids": [],
+  "problems": [],
+  "passed": true
+}

@@ -1,0 +1,41 @@
+{
+  "preferred_regions": [
+    "서울",
+    "경기"
+  ],
+  "min_salary_manwon": 3000,
+  "require_disclosed_salary": false,
+  "min_jobplanet_rating": 2.8,
+  "allow_intern": false,
+  "max_required_experience_years": 1,
+  "excluded_companies": [
+    "ExclusionCorp"
+  ],
+  "target_roles": [
+    "프론트엔드",
+    "풀스택",
+    "AI 서비스",
+    "AI 제품",
+    "AI FDE",
+    "업무 자동화"
+  ],
+  "forbidden_phrases": [
+    "바로 근무 가능합니다",
+    "최고의",
+    "완벽한",
+    "압도적인",
+    "출시하여 운영",
+    "시너지",
+    "혁신적",
+    "획기적",
+    "탁월",
+    "일원화",
+    "고자 합니다",
+    "열정을 바탕으로",
+    "최선을 다하겠습니다",
+    "열심히 하겠습니다",
+    "귀사의 비전"
+  ],
+  "require_approval_for_external_actions": true,
+  "min_required_match_ratio": 0.5
+}

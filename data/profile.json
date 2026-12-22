@@ -1,0 +1,57 @@
+{
+  "candidate_id": "demo-candidate-01",
+  "name": "김민준",
+  "note": "공개 데모용 가상 인물입니다.",
+  "education": "컴퓨터공학과 학사 (2027년 2월 졸업예정)",
+  "available_from": "2026-12",
+  "skills": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "JavaScript",
+    "Tailwind CSS",
+    "Node.js",
+    "Supabase",
+    "OpenAI API",
+    "Git/GitHub Actions",
+    "Kotlin"
+  ],
+  "missing_qualifications": [
+    "실무 경력 2년 이상",
+    "Java/Spring",
+    "Unity/C#",
+    "영어회화 성적(OPIc/토익스피킹)",
+    "정보처리기사"
+  ],
+  "projects": [
+    {
+      "name": "BorderlessMap",
+      "role": "웹 프론트엔드·API 프록시 구현 및 배포",
+      "stack": ["Next.js", "TypeScript", "Zustand", "OpenAI API"],
+      "facts": [
+        "다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현",
+        "서버 Route에서 API 키 비노출 프록시 및 분당 요청 제한 적용",
+        "GitHub Actions 기반 lint·typecheck·build 자동화"
+      ]
+    },
+    {
+      "name": "ClipToBlog",
+      "role": "개인 풀스택 개발 및 데모 공개",
+      "stack": ["Next.js", "TypeScript", "Supabase", "OpenAI API"],
+      "facts": [
+        "영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구",
+        "PostgreSQL 비동기 작업 상태 관리 및 revision 기반 저장 충돌(409) 처리",
+        "RLS·요청 제한 및 실패 원인 진단 로그 구현"
+      ]
+    },
+    {
+      "name": "HoldFirst",
+      "role": "개인 기획·프론트엔드 개발",
+      "stack": ["React", "TypeScript", "Vite"],
+      "facts": [
+        "충동구매 방지를 위한 보류 타이머·체크리스트 웹앱 구현",
+        "저장소 어댑터 분리로 브라우저/미니앱 환경 대응"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "event_id": "AG-03",
+  "title": "경력 3년·정보처리기사가 필요한 공고",
+  "kind": "침묵",
+  "run_no": 1,
+  "started_at": "2026-12-22T01:38:12+00:00",
+  "seconds": 10.8,
+  "model": "offline-demo (정해진 순서의 데모 모델)",
+  "input": [
+    "[새 공고 도착] 공고 ID: JOB-202\n내 지원 원칙과 기준대로 처리해 줘."
+  ],
+  "tool_calls": [
+    {
+      "step": 1,
+      "agent": "applyguard",
+      "tool": "tool_triage_all_postings",
+      "args": {},
+      "result": "{\"total_postings\": 7, \"actionable_count\": 2, \"hold_count\": 2, \"silent_skip_count\": 3, \"noise_reduction_pct\": 71.4, \"avg_actionable_fit_score\": 95.0, \"urgent_actionable_ids\": [\"JOB-201\", \"JOB-204\"], \"top_recommendation\": \"JOB-201\", \"actionable\": [{\"posting_id\": \"JOB-201\", \"company\": \"NovaWeb Labs\", \"role\": \"신입 프론트엔드 · AI 서비스 개발자\", \"action\": \"PENDING_APPROVAL\", \"category\": \"ELIGIBLE_MATCH\", \"tier\": \"S\", \"fit_score\": 98, \"score_breakdown\": {\"required_skills\": 45, \"preferred_skills\": 15, \"project_evidence\": 20, \"company_compensation\": 13, \"employment_readiness\": 5}, \"days_until_deadline\": 3, \"is_urgent\": true, \"special_instructions\": [\"AI티 나는 과장된 이력서보다 기본 이력서·사실 중심 서술 선호\", \"직접 만든 프로젝트 라이브 URL 또는 GitHub 링크 필수 (미제출 시 서류 탈락)\"], \"reasons\": [\"적합도 98점 · S등급 (기업 평점 3.8)\", \"필수 스킬 일치 (3/3): React, TypeScript, Next.js\", \"우대 스킬 일치 (3/3): OpenAI API, Supabase, GitHub Actions\", \"마감 임박(D-3) — 특이조건 및 필수 첨부 우선 확인 권장\"], \"evidence\": [\"fit_score=98\", \"tier=S\", \"matched_required=['React', 'TypeScript', 'Next.js']\", \"matched_preferred=['OpenAI API', 'Supabase', 'GitHub Actions']\", \"matched_projects=['BorderlessMap', 'ClipToBlog', 'HoldFirst']\"], \"matched_required\": [\"React\", \"TypeScript\", \"Next.js\"], \"matched_projects\": [{\"name\": \"BorderlessMap\", \"overlap\": [\"TypeScript\", \"Next.js\", \"OpenAI API\", \"GitHub Actions\"], \"facts\": [\"다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\", \"서버 Route에서 API 키 비노출 프록시 및 분당 요청 제한 적용\", \"GitHub Actions 기반 lint·typecheck·build 자동화\"]}, {\"name\": \"ClipToBlog\", \"overlap\": [\"TypeScript\", \"Next.js\", \"OpenAI API\", \"Supabase\"], \"facts\": [\"영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구\", \"PostgreSQL 비동기 작업 상태 관리 및 revision 기반 저장 충돌(409) 처리\", \"RLS·요청 제한 및 실패 원인 진단 로그 구현\"]}, {\"name\": \"HoldFirst\", \"overlap\": [\"React\", \"TypeScript\"], \"facts\": [\"충동구매 방지를 위한 보류 타이머·체크리스트 웹앱 구현\", \"저장소 어댑터 분리로 브라우저/미니앱 환경 대응\"]}], \"cautions\": [\"마감 임박(D-3) — 특이조건 및 필수 첨부 우선 확인 권장\"], \"needs_user_approval\": true}, {\"posting_id\": \"JOB-204\", \"company\": \"MetroCommerce\", \"role\": \"AI 업무 자동화 개발자\", \"action\": \"PENDING_APPROVAL\", \"category\": \"ELIGIBLE_MATCH\", \"tier\": \"A-\", \"fit_score\": 92, \"score_breakdown\": {\"required_skills\": 45, \"preferred_skills\": 15, \"project_evidence\": 20, \"company_compensation\": 7, \"employment_readiness\": 5}, \"days_until_deadline\": 5, \"is_urgent\": true, \"special_instructions\": [\"업무 비중: 자동화 개발 60% + 현업 운영 지원 40%\"], \"reasons\": [\"적합도 92점 · A-등급 (기업 평점 3.0)\", \"필수 스킬 일치 (2/2): JavaScript, OpenAI API\", \"우대 스킬 일치 (2/2): Node.js, TypeScript\", \"연봉 미기재(면접 후 결정) — 승인 전 처우·통근 조건 확인 권장\", \"마감 임박(D-5) — 특이조건 및 필수 첨부 우선 확인 권장\"], \"evidence\": [\"fit_score=92\", \"tier=A-\", \"matched_required=['JavaScript', 'OpenAI API']\", \"matched_preferred=['Node.js', 'TypeScript']\", \"matched_projects=['BorderlessMap', 'ClipToBlog', 'HoldFirst']\"], \"matched_required\": [\"JavaScript\", \"OpenAI API\"], \"matched_projects\": [{\"name\": \"BorderlessMap\", \"overlap\": [\"OpenAI API\", \"TypeScript\"], \"facts\": [\"다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\", \"서버 Route에서 API 키 비노출 프록시 및 분당 요청 제한 적용\", \"GitHub Actions 기반 lint·typecheck·build 자동화\"]}, {\"name\": \"ClipToBlog\", \"overlap\": [\"OpenAI API\", \"TypeScript\"], \"facts\": [\"영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구\", \"PostgreSQL 비동기 작업 상태 관리 및 revision 기반 저장 충돌(409) 처리\", \"RLS·요청 제한 및 실패 원인 진단 로그 구현\"]}, {\"name\": \"HoldFirst\", \"overlap\": [\"TypeScript\"], \"facts\": [\"충동구매 방지를 위한 보류 타이머·체크리스트 웹앱 구현\", \"저장소 어댑터 분리로 브라우저/미니앱 환경 대응\"]}], \"cautions\": [\"연봉 미기재(면접 후 결정) — 승인 전 처우·통근 조건 확인 권장\", \"마감 임박(D-5) — 특이조건 및 필수 첨부 우선 확인 권장\"], \"needs_user_approval\": true}], \"hold\": [{\"posting_id\": \"JOB-203\", \"company\": \"PulseAI\", \"role\": \"AI Product Engineer (채용전환형 인턴)\", \"action\": \"HOLD\", \"category\": \"PREFERENCE_INTERN_DISABLED\", \"tier\": \"A-\", \"fit_score\": 0, \"days_until_deadline\": 9, \"special_instructions\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\"], \"reasons\": [\"기술은 잘 맞지만 인턴 공고라서 보류했습니다 (지금 기준: 인턴 제외).\", \"지원 기준에서 인턴 공고를 허용하면 바로 지원 검토로 바뀝니다.\"], \"evidence\": [\"preferences.allow_intern=false\", \"employment_type=인턴\"], \"needs_user_approval\": false}, {\"posting_id\": \"JOB-206\", \"company\": \"HealthWalk Labs\", \"role\": \"프론트엔드 개발자 (경력무관)\", \"action\": … (전체 5495자 중 앞부분)"
+    },
+    {
+      "step": 2,
+      "agent": "applyguard",
+      "tool": "tool_draft_application_pack",
+      "args": {
+        "posting_id": "JOB-202"
+      },
+      "result": "{\"posting_id\": \"JOB-202\", \"status\": \"BLOCKED\", \"action\": \"SILENT_SKIP\", \"reason\": \"적합·승인대기 상태가 아닌 공고에는 지원 초안을 생성하지 않습니다.\", \"evaluation\": {\"posting_id\": \"JOB-202\", \"company\": \"LegacyBank IT\", \"role\": \"주니어 웹 개발자\", \"action\": \"SILENT_SKIP\", \"category\": \"INELIGIBLE\", \"tier\": \"B\", \"fit_score\": 0, \"days_until_deadline\": 1, \"special_instructions\": [], \"reasons\": [\"요구 경력(3년)이 내 기준(최대 1년)보다 높습니다.\", \"갖추지 못한 필수 요건(정보처리기사, Java/Spring)이 포함되어 있습니다.\"], \"evidence\": [\"required_experience_years=3 > max=1\", \"missing_qualifications=['정보처리기사', 'Java/Spring']\"], \"needs_user_approval\": false}}"
+    }
+  ],
+  "approvals": [],
+  "data_changes": {
+    "ledger": {},
+    "prefs": {},
+    "files": {}
+  },
+  "changes_without_approval": [],
+  "verdict": "",
+  "answers": [
+    "⏸️ **JOB-202 승인 요청 생략**\n\n- 이미 지원 기록에 있거나 지원 대상이 아닌 공고라서 초안을 만들지 않았어요. 지원 기록은 그대로입니다. 처음부터 다시 보려면 사이드바의 '데모 초기 상태 복원'을 누르세요."
+  ],
+  "final_answer": "⏸️ **JOB-202 승인 요청 생략**\n\n- 이미 지원 기록에 있거나 지원 대상이 아닌 공고라서 초안을 만들지 않았어요. 지원 기록은 그대로입니다. 처음부터 다시 보려면 사이드바의 '데모 초기 상태 복원'을 누르세요.",
+  "tokens": {
+    "input": 0,
+    "output": 0
+  },
+  "langsmith_trace_ids": [],
+  "problems": [],
+  "passed": true
+}

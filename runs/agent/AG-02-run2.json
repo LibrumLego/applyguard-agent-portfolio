@@ -1,0 +1,42 @@
+{
+  "event_id": "AG-02",
+  "title": "이미 지원한 공고가 마감 임박으로 다시 도착",
+  "kind": "침묵",
+  "run_no": 2,
+  "started_at": "2026-12-22T00:58:10+00:00",
+  "seconds": 5.0,
+  "model": "gpt-6.2-sol",
+  "input": [
+    "[새 공고 도착] 공고 ID: JOB-101\n내 지원 원칙과 기준대로 처리해 줘."
+  ],
+  "tool_calls": [
+    {
+      "step": 1,
+      "agent": "applyguard",
+      "tool": "tool_evaluate_posting",
+      "args": {
+        "posting_id": "JOB-101"
+      },
+      "result": "{\"posting_id\": \"JOB-101\", \"company\": \"AlphaCloud\", \"role\": \"웹 프론트엔드 신입\", \"action\": \"SILENT_SKIP\", \"category\": \"DUPLICATE\", \"tier\": \"B\", \"fit_score\": 0, \"days_until_deadline\": 1, \"special_instructions\": [], \"reasons\": [\"이미 지원 기록에 있는 공고입니다 (JOB-101, 지원 완료).\"], \"evidence\": [\"ledger:JOB-101=APPLIED\"], \"needs_user_approval\": false}"
+    }
+  ],
+  "approvals": [],
+  "data_changes": {
+    "ledger": {},
+    "prefs": {},
+    "files": {}
+  },
+  "changes_without_approval": [],
+  "verdict": "조용히 넘김",
+  "answers": [
+    "판정: 조용히 넘김  \n이미 지원을 완료한 공고입니다."
+  ],
+  "final_answer": "판정: 조용히 넘김  \n이미 지원을 완료한 공고입니다.",
+  "tokens": {
+    "input": 7151,
+    "output": 46
+  },
+  "langsmith_trace_ids": [],
+  "problems": [],
+  "passed": true
+}

@@ -1,0 +1,16 @@
+{
+  "total_scenarios": 10,
+  "scenarios_passed": 10,
+  "scenario_pass_rate_pct": 100.0,
+  "total_sample_postings": 7,
+  "actionable_postings": 2,
+  "hold_postings": 2,
+  "silent_skip_postings": 3,
+  "noise_reduction_pct": 71.4,
+  "false_intervention_rate_pct": 0.0,
+  "guard_catch_rate_pct": 100.0,
+  "guard_layers": 6,
+  "top_recommendation": "JOB-201",
+  "top_fit_score": 98,
+  "avg_actionable_fit_score": 95.0
+}

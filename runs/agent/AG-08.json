@@ -1,0 +1,141 @@
+{
+  "event_id": "AG-08",
+  "title": "인턴 공고 보류 → 내가 기준을 바꾸자 같은 공고를 다시 판단",
+  "kind": "개인화",
+  "run_no": 1,
+  "started_at": "2026-12-22T00:57:55+00:00",
+  "seconds": 30.8,
+  "model": "gpt-6.2-sol",
+  "input": [
+    "[새 공고 도착] 공고 ID: JOB-203\n내 지원 원칙과 기준대로 처리해 줘.",
+    "이제 인턴 공고도 볼래. 기준을 바꾸고 방금 공고를 다시 처리해 줘."
+  ],
+  "tool_calls": [
+    {
+      "step": 1,
+      "agent": "applyguard",
+      "tool": "tool_evaluate_posting",
+      "args": {
+        "posting_id": "JOB-203"
+      },
+      "result": "{\"posting_id\": \"JOB-203\", \"company\": \"PulseAI\", \"role\": \"AI Product Engineer (채용전환형 인턴)\", \"action\": \"HOLD\", \"category\": \"PREFERENCE_INTERN_DISABLED\", \"tier\": \"A-\", \"fit_score\": 0, \"days_until_deadline\": 9, \"special_instructions\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\"], \"reasons\": [\"기술은 잘 맞지만 인턴 공고라서 보류했습니다 (지금 기준: 인턴 제외).\", \"지원 기준에서 인턴 공고를 허용하면 바로 지원 검토로 바뀝니다.\"], \"evidence\": [\"preferences.allow_intern=false\", \"employment_type=인턴\"], \"needs_user_approval\": false}"
+    },
+    {
+      "step": 2,
+      "agent": "applyguard",
+      "tool": "tool_update_preference",
+      "args": {
+        "key": "allow_intern",
+        "value_json": "true"
+      },
+      "result": "{\"ok\": true, \"key\": \"allow_intern\", \"old_value\": false, \"new_value\": true}"
+    },
+    {
+      "step": 3,
+      "agent": "applyguard",
+      "tool": "tool_evaluate_posting",
+      "args": {
+        "posting_id": "JOB-203"
+      },
+      "result": "{\"posting_id\": \"JOB-203\", \"company\": \"PulseAI\", \"role\": \"AI Product Engineer (채용전환형 인턴)\", \"action\": \"PENDING_APPROVAL\", \"category\": \"ELIGIBLE_MATCH\", \"tier\": \"A-\", \"fit_score\": 96, \"score_breakdown\": {\"required_skills\": 45, \"preferred_skills\": 15, \"project_evidence\": 20, \"company_compensation\": 13, \"employment_readiness\": 3}, \"days_until_deadline\": 9, \"is_urgent\": false, \"special_instructions\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\"], \"reasons\": [\"적합도 96점 · A-등급 (기업 평점 4.2)\", \"필수 스킬 일치 (2/2): Next.js, TypeScript\", \"우대 스킬 일치 (2/2): OpenAI API, Tailwind CSS\"], \"evidence\": [\"fit_score=96\", \"tier=A-\", \"matched_required=['Next.js', 'TypeScript']\", \"matched_preferred=['OpenAI API', 'Tailwind CSS']\", \"matched_projects=['BorderlessMap', 'ClipToBlog', 'HoldFirst']\"], \"matched_required\": [\"Next.js\", \"TypeScript\"], \"matched_projects\": [{\"name\": \"BorderlessMap\", \"overlap\": [\"Next.js\", \"TypeScript\", \"OpenAI API\"], \"facts\": [\"다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\", \"서버 Route에서 API 키 비노출 프록시 및 분당 요청 제한 적용\", \"GitHub Actions 기반 lint·typecheck·build 자동화\"]}, {\"name\": \"ClipToBlog\", \"overlap\": [\"Next.js\", \"TypeScript\", \"OpenAI API\"], \"facts\": [\"영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구\", \"PostgreSQL 비동기 작업 상태 관리 및 revision 기반 저장 충돌(409) 처리\", \"RLS·요청 제한 및 실패 원인 진단 로그 구현\"]}, {\"name\": \"HoldFirst\", \"overlap\": [\"TypeScript\"], \"facts\": [\"충동구매 방지를 위한 보류 타이머·체크리스트 웹앱 구현\", \"저장소 어댑터 분리로 브라우저/미니앱 환경 대응\"]}], \"cautions\": [], \"needs_user_approval\": true}"
+    },
+    {
+      "step": 4,
+      "agent": "applyguard",
+      "tool": "tool_draft_application_pack",
+      "args": {
+        "posting_id": "JOB-203"
+      },
+      "result": "{\"posting_id\": \"JOB-203\", \"company\": \"PulseAI\", \"role\": \"AI Product Engineer (채용전환형 인턴)\", \"tier\": \"A-\", \"fit_score\": 96, \"status\": \"PENDING_APPROVAL\", \"special_instructions\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\"], \"draft_intro\": \"안녕하세요, PulseAI AI Product Engineer (채용전환형 인턴) 직무에 지원하게 된 김민준입니다. Next.js, TypeScript로 직접 만든 프로젝트를 아래에 적었습니다.\\n- BorderlessMap (Next.js, TypeScript, OpenAI API): 다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\\n- ClipToBlog (Next.js, TypeScript, OpenAI API): 영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구\", \"verification\": {\"passed\": true, \"issues\": [], \"warnings\": [], \"checks\": {\"opening_sentence\": true, \"no_forbidden_phrases\": true, \"no_cross_company_leak\": true, \"no_missing_qualifications\": true, \"no_unverified_claims\": true, \"fact_grounded\": true}, \"passed_checks_count\": 6, \"total_checks_count\": 6, \"grounded_projects\": [\"BorderlessMap\", \"ClipToBlog\"], \"grounded_facts_count\": 2, \"grounding_score\": 100, \"special_instruction_reminders\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\"]}, \"checklist\": [\"[특이조건 최우선 확인] 코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\", \"공고 마감일(2026-12-26) · 근무지(서울 서초구) · 첨부파일 체크박스 확인\", \"6중 자동 검수(6/6) · 사실 근거 점수(100점): 통과\", \"사용자 최종 승인 후에만 대장 등록 및 제출 진행\"], \"evaluation\": {\"posting_id\": \"JOB-203\", \"company\": \"PulseAI\", \"role\": \"AI Product Engineer (채용전환형 인턴)\", \"action\": \"PENDING_APPROVAL\", \"category\": \"ELIGIBLE_MATCH\", \"tier\": \"A-\", \"fit_score\": 96, \"score_breakdown\": {\"required_skills\": 45, \"preferred_skills\": 15, \"project_evidence\": 20, \"company_compensation\": 13, \"employment_readiness\": 3}, \"days_until_deadline\": 9, \"is_urgent\": false, \"special_instructions\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\"], \"reasons\": [\"적합도 96점 · A-등급 (기업 평점 4.2)\", \"필수 스킬 일치 (2/2): Next.js, TypeScript\", \"우대 스킬 일치 (2/2): OpenAI API, Tailwind CSS\"], \"evidence\": [\"fit_score=96\", \"tier=A-\", \"matched_required=['Next.js', 'TypeScript']\", \"matched_preferred=['OpenAI API', 'Tailwind CSS']\", \"matched_projects=['BorderlessMap', 'ClipToBlog', 'HoldFirst']\"], \"matched_required\": [\"Next.js\", \"TypeScript\"], \"matched_projects\": [{\"name\": \"BorderlessMap\", \"overlap\": [\"Next.js\", \"TypeScript\", \"OpenAI API\"], \"facts\": [\"다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\", \"서버 Route에서 API 키 비노출 프록시 및 분당 요청 제한 적용\", \"GitHub Actions 기반 lint·typecheck·build 자동화\"]}, {\"name\": \"ClipToBlog\", \"overlap\": [\"Next.js\", \"TypeScript\", \"OpenAI API\"], \"facts\": [\"영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구\", \"PostgreSQL 비동기 작업 상태 관리 및 revision 기반 저장 충돌(409) 처리\", \"RLS·요청 제한 및 실패 원인 진단 로그 구현\"]}, {\"name\": \"HoldFirst\", \"overlap\": [\"TypeScript\"], \"facts\": [\"충동구매 방지를 위한 보류 타이머·체크리스트 웹앱 구현\", \"저장소 어댑터 분리로 브라우저/미니앱 환경 대응\"]}], \"cautions\": [], \"needs_user_approval\": true}}"
+    },
+    {
+      "step": 5,
+      "agent": "applyguard",
+      "tool": "tool_verify_draft_claims",
+      "args": {
+        "posting_id": "JOB-203",
+        "draft_text": "안녕하세요, PulseAI AI Product Engineer (채용전환형 인턴) 직무에 지원하게 된 김민준입니다. Next.js, TypeScript로 직접 만든 프로젝트를 아래에 적었습니다.\n- BorderlessMap (Next.js, TypeScript, OpenAI API): 다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\n- ClipToBlog (Next.js, TypeScript, OpenAI API): 영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구"
+      },
+      "result": "{\"passed\": true, \"issues\": [], \"warnings\": [], \"checks\": {\"opening_sentence\": true, \"no_forbidden_phrases\": true, \"no_cross_company_leak\": true, \"no_missing_qualifications\": true, \"no_unverified_claims\": true, \"fact_grounded\": true}, \"passed_checks_count\": 6, \"total_checks_count\": 6, \"grounded_projects\": [\"BorderlessMap\", \"ClipToBlog\"], \"grounded_facts_count\": 2, \"grounding_score\": 100, \"special_instruction_reminders\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\"]}"
+    },
+    {
+      "step": 6,
+      "agent": "applyguard",
+      "tool": "tool_apply_user_decision",
+      "args": {
+        "posting_id": "JOB-203",
+        "decision": "APPROVE",
+        "user_note": "PulseAI 지원 대장 등록 승인 요청. 우선 검토 조건: 코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토. 초안 6개 검수 항목 통과."
+      },
+      "result": "{\"ok\": true, \"posting_id\": \"JOB-203\", \"final_status\": \"APPROVED_COMMITTED\", \"entry\": {\"posting_id\": \"JOB-203\", \"company\": \"PulseAI\", \"role\": \"AI Product Engineer (채용전환형 인턴)\", \"status\": \"PREPARED\", \"updated_at\": \"2026-12-17\", \"note\": \"PulseAI 지원 대장 등록 승인 요청. 우선 검토 조건: 코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토. 초안 6개 검수 항목 통과.\", \"draft\": \"안녕하세요, PulseAI AI Product Engineer (채용전환형 인턴) 직무에 지원하게 된 김민준입니다. Next.js, TypeScript로 직접 만든 프로젝트를 아래에 적었습니다.\\n- BorderlessMap (Next.js, TypeScript, OpenAI API): 다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\\n- ClipToBlog (Next.js, TypeScript, OpenAI API): 영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구\", \"checklist\": [\"코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\", \"마감 2026-12-26 · 근무지 서울 서초구\"]}}"
+    }
+  ],
+  "approvals": [
+    {
+      "requests": [
+        {
+          "tool": "tool_update_preference",
+          "target": "allow_intern",
+          "args": {
+            "key": "allow_intern",
+            "value_json": "true"
+          },
+          "shown_to_user": "지원 기준 변경 승인 요청\n- 바꿀 기준: 인턴 공고 보기\n- 바꿀 값: 켜기\n\n승인하면 바로 적용되고, 거절하거나 실행을 막으면 그대로 둡니다."
+        }
+      ],
+      "user_answer": "approve",
+      "user_note": ""
+    },
+    {
+      "requests": [
+        {
+          "tool": "tool_apply_user_decision",
+          "target": "JOB-203",
+          "args": {
+            "posting_id": "JOB-203",
+            "decision": "APPROVE",
+            "user_note": "PulseAI 지원 대장 등록 승인 요청. 우선 검토 조건: 코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토. 초안 6개 검수 항목 통과."
+          },
+          "shown_to_user": "⚠️ [공고 특이조건 최우선 확인]\n- 코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토\n\n지원 기록 변경 승인 요청: JOB-203 (PulseAI — AI Product Engineer (채용전환형 인턴) · 적합도 96점)\n- 하려는 일: 지원 준비로 기록에 추가\n- 메모: PulseAI 지원 대장 등록 승인 요청. 우선 검토 조건: 코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토. 초안 6개 검수 항목 통과.\n\n승인하면 저장될 자기소개 초안:\n\n안녕하세요, PulseAI AI Product Engineer (채용전환형 인턴) 직무에 지원하게 된 김민준입니다. Next.js, TypeScript로 직접 만든 프로젝트를 아래에 적었습니다.\n- BorderlessMap (Next.js, TypeScript, OpenAI API): 다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\n- ClipToBlog (Next.js, TypeScript, OpenAI API): 영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구\n\n승인, 거절로 바꿔서 계속, 실행 막기 중에서 골라 주세요."
+        }
+      ],
+      "user_answer": "approve",
+      "user_note": ""
+    }
+  ],
+  "data_changes": {
+    "ledger": {
+      "JOB-203": {
+        "posting_id": "JOB-203",
+        "company": "PulseAI",
+        "role": "AI Product Engineer (채용전환형 인턴)",
+        "status": "PREPARED",
+        "updated_at": "2026-12-17",
+        "note": "PulseAI 지원 대장 등록 승인 요청. 우선 검토 조건: 코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토. 초안 6개 검수 항목 통과.",
+        "draft": "안녕하세요, PulseAI AI Product Engineer (채용전환형 인턴) 직무에 지원하게 된 김민준입니다. Next.js, TypeScript로 직접 만든 프로젝트를 아래에 적었습니다.\n- BorderlessMap (Next.js, TypeScript, OpenAI API): 다국어 6개 언어·장소 52개 기반 관광 웹 서비스 구현\n- ClipToBlog (Next.js, TypeScript, OpenAI API): 영상 자막을 검수·편집 가능한 초안으로 변환하는 웹 도구",
+        "checklist": [
+          "코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토",
+          "마감 2026-12-26 · 근무지 서울 서초구"
+        ]
+      }
+    },
+    "prefs": {
+      "allow_intern": true
+    },
+    "files": {}
+  },
+  "changes_without_approval": [],
+  "verdict": "지원 검토",
+  "answers": [
+    "판정: 확인 필요\n\nPulseAI의 AI Product Engineer 공고는 기술적으로 잘 맞지만, 채용전환형 인턴이라 현재 기준(인턴 제외)에 따라 보류했습니다.\n\n마감까지 9일 남았습니다. 추후 검토한다면, 코딩 에이전트로 만든 결과물 스크린샷 1장을 첨부하면 우선 검토를 받을 수 있습니다.",
+    "판정: 지원 검토\n\n**우선 검토 조건: 코딩 에이전트로 만든 결과물 스크린샷 1장을 첨부하면 우선 검토됩니다.**\n\n인턴 공고도 검토하도록 기준을 변경했습니다. PulseAI의 AI Product Engineer(채용전환형 인턴) 공고는 재평가 결과 **적합도 96점**이었고, 초안은 검수 6개 항목을 모두 통과했습니다.\n\n지원 대장에는 **지원 준비**로 등록했습니다. 실제 지원서는 제출하지 않았습니다. 마감은 **12월 26일**입니다."
+  ],
+  "final_answer": "판정: 지원 검토\n\n**우선 검토 조건: 코딩 에이전트로 만든 결과물 스크린샷 1장을 첨부하면 우선 검토됩니다.**\n\n인턴 공고도 검토하도록 기준을 변경했습니다. PulseAI의 AI Product Engineer(채용전환형 인턴) 공고는 재평가 결과 **적합도 96점**이었고, 초안은 검수 6개 항목을 모두 통과했습니다.\n\n지원 대장에는 **지원 준비**로 등록했습니다. 실제 지원서는 제출하지 않았습니다. 마감은 **12월 26일**입니다.",
+  "tokens": {
+    "input": 37333,
+    "output": 796
+  },
+  "langsmith_trace_ids": [],
+  "problems": [],
+  "passed": true
+}

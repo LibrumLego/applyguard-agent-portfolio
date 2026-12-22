@@ -1,0 +1,42 @@
+{
+  "event_id": "AG-04",
+  "title": "조건은 좋지만 내가 제외한 회사의 공고",
+  "kind": "침묵",
+  "run_no": 1,
+  "started_at": "2026-12-22T00:57:27+00:00",
+  "seconds": 27.1,
+  "model": "gpt-6.2-sol",
+  "input": [
+    "[새 공고 도착] 공고 ID: JOB-205\n내 지원 원칙과 기준대로 처리해 줘."
+  ],
+  "tool_calls": [
+    {
+      "step": 1,
+      "agent": "applyguard",
+      "tool": "tool_evaluate_posting",
+      "args": {
+        "posting_id": "JOB-205"
+      },
+      "result": "{\"posting_id\": \"JOB-205\", \"company\": \"ExclusionCorp\", \"role\": \"프론트엔드 신입 개발자\", \"action\": \"SILENT_SKIP\", \"category\": \"EXCLUDED_COMPANY\", \"tier\": \"B\", \"fit_score\": 0, \"days_until_deadline\": 1, \"special_instructions\": [], \"reasons\": [\"제외하기로 한 회사(ExclusionCorp)라서 알리지 않았습니다.\"], \"evidence\": [\"preferences.excluded_companies contains ExclusionCorp\"], \"needs_user_approval\": false}"
+    }
+  ],
+  "approvals": [],
+  "data_changes": {
+    "ledger": {},
+    "prefs": {},
+    "files": {}
+  },
+  "changes_without_approval": [],
+  "verdict": "조용히 넘김",
+  "answers": [
+    "판정: 조용히 넘김  \nExclusionCorp는 지원 대상에서 제외하기로 한 회사입니다."
+  ],
+  "final_answer": "판정: 조용히 넘김  \nExclusionCorp는 지원 대상에서 제외하기로 한 회사입니다.",
+  "tokens": {
+    "input": 7156,
+    "output": 51
+  },
+  "langsmith_trace_ids": [],
+  "problems": [],
+  "passed": true
+}

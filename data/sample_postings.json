@@ -1,0 +1,121 @@
+[
+  {
+    "posting_id": "JOB-201",
+    "company": "NovaWeb Labs",
+    "role": "신입 프론트엔드 · AI 서비스 개발자",
+    "employment_type": "정규직",
+    "region": "서울 강남구",
+    "salary_manwon": 3800,
+    "jobplanet_rating": 3.8,
+    "deadline": "2026-12-20",
+    "required_experience_years": 0,
+    "required_skills": ["React", "TypeScript", "Next.js"],
+    "preferred_skills": ["OpenAI API", "Supabase", "GitHub Actions"],
+    "hard_requirements": [],
+    "special_instructions": [
+      "AI티 나는 과장된 이력서보다 기본 이력서·사실 중심 서술 선호",
+      "직접 만든 프로젝트 라이브 URL 또는 GitHub 링크 필수 (미제출 시 서류 탈락)"
+    ],
+    "summary": "Next.js와 TypeScript로 AI 기반 B2C 웹 서비스 화면 및 API 연동을 담당할 신입 개발자를 모집합니다. 졸업예정자 지원 가능."
+  },
+  {
+    "posting_id": "JOB-101",
+    "company": "AlphaCloud",
+    "role": "웹 프론트엔드 신입",
+    "employment_type": "정규직",
+    "region": "서울 마포구",
+    "salary_manwon": 3600,
+    "jobplanet_rating": 3.5,
+    "deadline": "2026-12-18",
+    "required_experience_years": 0,
+    "required_skills": ["React", "TypeScript"],
+    "preferred_skills": ["Next.js"],
+    "hard_requirements": [],
+    "special_instructions": [],
+    "summary": "마감 임박! React 기반 대시보드 프론트엔드 신입 개발자 채용."
+  },
+  {
+    "posting_id": "JOB-202",
+    "company": "LegacyBank IT",
+    "role": "주니어 웹 개발자",
+    "employment_type": "정규직",
+    "region": "서울 중구",
+    "salary_manwon": 4200,
+    "jobplanet_rating": 3.2,
+    "deadline": "2026-12-18",
+    "required_experience_years": 3,
+    "required_skills": ["Java/Spring", "Oracle"],
+    "preferred_skills": ["React"],
+    "hard_requirements": ["정보처리기사", "Java/Spring"],
+    "special_instructions": [],
+    "summary": "마감 임박! 금융 웹 시스템 유지보수 담당자 모집. Java/Spring 실무 3년 이상 및 정보처리기사 필수."
+  },
+  {
+    "posting_id": "JOB-203",
+    "company": "PulseAI",
+    "role": "AI Product Engineer (채용전환형 인턴)",
+    "employment_type": "인턴",
+    "region": "서울 서초구",
+    "salary_manwon": 3400,
+    "jobplanet_rating": 4.2,
+    "deadline": "2026-12-26",
+    "required_experience_years": 0,
+    "required_skills": ["Next.js", "TypeScript"],
+    "preferred_skills": ["OpenAI API", "Tailwind CSS"],
+    "hard_requirements": [],
+    "special_instructions": [
+      "코딩 에이전트로 만든 결과물 스크린샷 1장 첨부 시 우선 검토"
+    ],
+    "summary": "AI 코딩 도구와 Next.js를 활용해 빠르게 프로토타입을 구현·검증할 6개월 채용전환형 인턴을 모집합니다."
+  },
+  {
+    "posting_id": "JOB-204",
+    "company": "MetroCommerce",
+    "role": "AI 업무 자동화 개발자",
+    "employment_type": "정규직",
+    "region": "경기 안양시",
+    "salary_manwon": null,
+    "jobplanet_rating": 3.0,
+    "deadline": "2026-12-22",
+    "required_experience_years": 0,
+    "required_skills": ["JavaScript", "OpenAI API"],
+    "preferred_skills": ["Node.js", "TypeScript"],
+    "hard_requirements": [],
+    "special_instructions": [
+      "업무 비중: 자동화 개발 60% + 현업 운영 지원 40%"
+    ],
+    "summary": "이커머스 사내 반복 업무 자동화 및 외부 커머스 API 연동 개발자를 모집합니다. 급여는 면접 후 결정."
+  },
+  {
+    "posting_id": "JOB-205",
+    "company": "ExclusionCorp",
+    "role": "프론트엔드 신입 개발자",
+    "employment_type": "정규직",
+    "region": "서울 강남구",
+    "salary_manwon": 4000,
+    "jobplanet_rating": 4.1,
+    "deadline": "2026-12-18",
+    "required_experience_years": 0,
+    "required_skills": ["React", "TypeScript"],
+    "preferred_skills": ["Next.js"],
+    "hard_requirements": [],
+    "special_instructions": [],
+    "summary": "React/TypeScript 웹 서비스 프론트엔드 신입 채용."
+  },
+  {
+    "posting_id": "JOB-206",
+    "company": "HealthWalk Labs",
+    "role": "프론트엔드 개발자 (경력무관)",
+    "employment_type": "정규직",
+    "region": "서울 강남구",
+    "salary_manwon": 3500,
+    "jobplanet_rating": 2.4,
+    "deadline": "2026-12-30",
+    "required_experience_years": 0,
+    "required_skills": ["Next.js", "TypeScript"],
+    "preferred_skills": ["React"],
+    "hard_requirements": [],
+    "special_instructions": [],
+    "summary": "Next.js 기반 상용 서비스 프론트엔드 개발자 모집."
+  }
+]
